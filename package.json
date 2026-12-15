@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@storybook/addon-docs": "^10.1.4",
-    "@storybook/html-vite": "^10.1.4",
+    "@storybook/html-vite": "^11.0.2",
     "@storybook/test-runner": "^0.26.0",
     "@types/jest-image-snapshot": "^6.4.0",
     "@types/node": "^26.0.0",
